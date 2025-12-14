@@ -1,0 +1,45 @@
+*{
+ margin: 0%;
+ padding: 0%;
+ box-sizing: border-box;
+ font-family: sans-serif;
+}
+body{
+    inline-size: 100%;
+    block-size: 100vh;
+    background-color: black;
+    color: white;
+}
+.hero-section{
+    inline-size: 100%;
+    block-size: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    /* background-color: black;
+    color: white; */
+
+}
+img{
+    width: 280px;
+    height: 340px;
+    border-radius: 30px;
+
+}
+.poster-card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    Box-shadow : 0 5px 15px rgba(255, 255, 255, 0.1);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+.poster-card:hover{
+    transform: scale(1.05);
+    
+}
